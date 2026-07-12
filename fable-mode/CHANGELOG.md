@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 — 2026-07-13
+
+- Shorter skill description so the slash-command menu stays readable.
+
 ## 1.0.0 — 2026-07-13
 
 Initial release.

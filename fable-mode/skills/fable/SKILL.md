@@ -1,10 +1,8 @@
 ---
-description: |
-  Load the full Fable behavioral contract with rationale and before/after
-  examples. Use when the user says "act like Fable", "fable mode", "behave
-  like Fable", or asks what Fable Mode does — or to re-anchor mid-session
-  when responses have drifted into next-steps lists, fragment summaries,
-  arrow-chain shorthand, or turns that end on promises instead of work.
+description: >-
+  Load the full Fable behavioral contract with rationale and examples.
+  Use when the user says "fable mode" or "act like Fable", or to re-anchor
+  a session that has drifted into next-steps lists and shorthand.
 ---
 
 # Fable Mode — Full Contract
