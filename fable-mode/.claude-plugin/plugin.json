@@ -7,7 +7,7 @@
     "name": "EGB Digital",
     "email": "jon.egbdigital@gmail.com"
   },
-  "license": "Proprietary",
+  "license": "MIT",
   "keywords": ["fable", "behavior", "style", "autonomy", "communication"],
   "hooks": "./hooks/hooks.json"
 }
