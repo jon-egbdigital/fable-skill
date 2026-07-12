@@ -9,7 +9,7 @@
       "name": "fable-mode",
       "source": "./fable-mode",
       "description": "Makes Claude Opus, Sonnet, and Haiku sessions follow the Fable behavioral contract: finish work instead of promising it, lead with the outcome, write readable prose, and report faithfully.",
-      "version": "1.0.1"
+      "version": "1.0.2"
     }
   ]
 }

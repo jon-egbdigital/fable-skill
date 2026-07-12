@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2 — 2026-07-13
+
+- Fix "Duplicate hooks file detected" error: `hooks/hooks.json` is loaded
+  automatically by convention, so the redundant `hooks` entry in
+  `plugin.json` is removed.
+
 ## 1.0.1 — 2026-07-13
 
 - Shorter skill description so the slash-command menu stays readable.
