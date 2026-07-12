@@ -25,10 +25,8 @@ Everything the plugin injects is plain markdown you can read: the compact contra
 
 Requires Node.js (already present for every Claude Code install).
 
-From this repository (local path or git URL):
-
 ```
-/plugin marketplace add <path-or-url-to-this-repo>
+/plugin marketplace add jon-egbdigital/fable-skill
 /plugin install fable-mode@fable
 ```
 
