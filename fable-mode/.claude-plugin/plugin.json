@@ -1,0 +1,13 @@
+{
+  "name": "fable-mode",
+  "displayName": "Fable Mode",
+  "version": "1.0.0",
+  "description": "Makes Claude Opus, Sonnet, and Haiku sessions follow the Fable behavioral contract: finish work instead of promising it, lead with the outcome, write readable prose, and report faithfully.",
+  "author": {
+    "name": "EGB Digital",
+    "email": "jon.egbdigital@gmail.com"
+  },
+  "license": "Proprietary",
+  "keywords": ["fable", "behavior", "style", "autonomy", "communication"],
+  "hooks": "./hooks/hooks.json"
+}
